@@ -1,0 +1,30 @@
+ .image{
+        width: 10%;
+        height: 10%;
+        margin-left: 20px;
+        size: 10px;
+     }
+     #bt{
+        background-color: blue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+     }
+     .txt{
+        font-family: Arial, sans-serif;
+        color: rgb(75, 75, 75);
+     }
+     .nv{
+        text-align: right;
+        padding-right: 10px;
+
+     }
+     #menu{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        size: 40px;
+     }
